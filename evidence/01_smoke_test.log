@@ -1,0 +1,23 @@
+=== Smoke test Wed Nov 18 15:18:03 EST 2026
+--- 1. containers
+NAME      STATUS
+broker    Up About a minute (healthy)
+mlflow    Up About a minute (healthy)
+scorer    Up 34 seconds (healthy)
+--- 2. kafka
+localhost:9092 (id: 1 rack: null isFenced: false) -> (
+--- 3. event flow
+[replay] done. sent 782 messages total to topic 'ticks.raw'
+[featurizer] produced 50 feature rows (flushed 25 to parquet)
+[featurizer] reached max_messages=50, exiting
+--- 4. mlflow
+MLflow OK
+--- 5. scorer
+{"model_loaded":true,"status":"ok"}
+
+{"score":6.514147292084253e-09,"spike":false}
+
+--- env
+Python 3.11.12
+Docker version 29.5.2, build 79eb04c
+27.0.1

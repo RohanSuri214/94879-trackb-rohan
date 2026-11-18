@@ -1,0 +1,13 @@
+=== Quickstart Wed Nov 18 15:16:33 EST 2026
+[replay] sent 600 messages (rate=20.0/s)
+[replay] sent 700 messages (rate=20.0/s)
+[replay] done. sent 782 messages total to topic 'ticks.raw'
+[featurizer] produced 375 feature rows (flushed 25 to parquet)
+[featurizer] produced 400 feature rows (flushed 25 to parquet)
+[featurizer] reached max_messages=400, exiting
+2026/11/18 15:17:21 INFO mlflow.tracking.fluent: Experiment with name 'volatility_spike_detection' does not exist. Creating a new experiment.
+[train] baseline PR-AUC: 0.1978
+[train] logistic regression PR-AUC: 0.2549
+[train] saved scoring artifact to models/artifacts/model.pkl
+ Container scorer Starting 
+ Container scorer Started 
