@@ -1,0 +1,23 @@
+=== B2 step 3: investigation Wed Nov 18 15:22:02 EST 2026
+--- scorer logs
+[score_service] WARNING: no model found at /app/models/artifacts/model-b2-missing.pkl. Run models/train_baseline.py first. Starting anyway (health check will report model_loaded=false).
+ * Serving Flask app 'score_service'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.21.0.4:8000
+[33mPress CTRL+C to quit[0m
+--- effective MODEL_PATH inside running container
+MODEL_PATH=/app/models/artifacts/model-b2-missing.pkl
+--- merged compose config (scorer env)
+    environment:
+      MODEL_PATH: /app/models/artifacts/model-b2-missing.pkl
+    healthcheck:
+--- what model files exist in the mounted folder
+total 4
+-rw-r--r-- 1 appuser appuser 1385 Nov 18 20:17 model.pkl
+--- what the Docker healthcheck runs
+["CMD-SHELL","python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\""]
+--- last healthcheck results
+exit=0 

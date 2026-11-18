@@ -1,0 +1,10 @@
+=== B2 step 2: broken variant applied Wed Nov 18 15:21:56 EST 2026
+NAME      STATUS
+scorer    Up 6 seconds (healthy)
+docker health: healthy, restarts: 0
+--- /health
+{"model_loaded":false,"status":"ok"}
+ HTTP 200
+--- /score
+{"error":"model not loaded"}
+ HTTP 503

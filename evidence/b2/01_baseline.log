@@ -1,0 +1,9 @@
+=== B2 step 1: healthy baseline Wed Nov 18 15:21:41 EST 2026
+NAME      STATUS
+scorer    Up 4 minutes (healthy)
+--- /health
+{"model_loaded":true,"status":"ok"}
+ HTTP 200
+--- /score
+{"score":6.514147292084253e-09,"spike":false}
+ HTTP 200

@@ -1,0 +1,6 @@
+=== B2 step 3b: does a restart fix it? Wed Nov 18 15:22:06 EST 2026
+docker health: healthy
+{"model_loaded":false,"status":"ok"}
+ HTTP 200
+{"error":"model not loaded"}
+ HTTP 503

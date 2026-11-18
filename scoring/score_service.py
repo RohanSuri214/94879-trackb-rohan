@@ -35,7 +35,31 @@ def load_model():
 
 @app.route("/health", methods=["GET"])
 def health():
-    return jsonify({"status": "ok", "model_loaded": _state["model"] is not None})
+    # Liveness only: "the process is up and answering HTTP". It does NOT mean
+    # the service can score. Use /ready for that.
+    return jsonify({"status": "alive", "model_loaded": _state["model"] is not None})
+
+
+# B2 hardening: a fixed, valid feature row used as a readiness probe.
+_READY_PROBE = {"midprice_returns": 0.0, "spread_normalized": 1e-6,
+                "order_book_imbalance": 0.0, "trade_intensity": 100}
+
+
+@app.route("/ready", methods=["GET"])
+def ready():
+    """Readiness: 200 only if the service can actually produce a score.
+    Runs the same scaler + model path as /score on a fixed probe row, so a
+    missing, corrupt or incompatible model makes this return 503."""
+    if _state["model"] is None:
+        return jsonify({"ready": False, "reason": f"model not loaded from {MODEL_PATH}"}), 503
+    try:
+        x = pd.DataFrame([_READY_PROBE])[FEATURE_COLUMNS]
+        prob = float(_state["model"].predict_proba(_state["scaler"].transform(x))[0, 1])
+    except Exception as exc:  # any failure on the real scoring path = not ready
+        return jsonify({"ready": False, "reason": f"probe score failed: {exc}"}), 503
+    if not 0.0 <= prob <= 1.0:
+        return jsonify({"ready": False, "reason": f"probe score out of range: {prob}"}), 503
+    return jsonify({"ready": True, "model_path": MODEL_PATH})
 
 
 @app.route("/score", methods=["POST"])

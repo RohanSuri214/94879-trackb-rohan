@@ -1,0 +1,17 @@
+=== B2 step 5a: HARDENED check on the BROKEN deployment Wed Nov 18 15:22:49 EST 2026
+t+5s docker health: starting (failing streak 0)
+t+20s docker health: starting (failing streak 2)
+t+40s docker health: starting (failing streak 4)
+t+60s docker health: unhealthy (failing streak 6)
+t+80s docker health: unhealthy (failing streak 8)
+NAME      STATUS
+scorer    Up About a minute (unhealthy)
+--- /health (liveness)
+{"model_loaded":false,"status":"alive"}
+ HTTP 200
+--- /ready (readiness)
+{"ready":false,"reason":"model not loaded from /app/models/artifacts/model-b2-missing.pkl"}
+ HTTP 503
+--- /score
+{"error":"model not loaded"}
+ HTTP 503

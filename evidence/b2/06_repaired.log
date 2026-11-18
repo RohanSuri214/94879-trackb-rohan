@@ -1,0 +1,19 @@
+=== B2 step 5b: REPAIRED (base config) + hardened check Wed Nov 18 15:24:31 EST 2026
+NAME      STATUS
+scorer    Up 6 seconds (healthy)
+MODEL_PATH: MODEL_PATH=/app/models/artifacts/model.pkl
+--- /health
+{"model_loaded":true,"status":"alive"}
+ HTTP 200
+--- /ready
+{"model_path":"/app/models/artifacts/model.pkl","ready":true}
+ HTTP 200
+--- /score (3 real requests)
+{"score":6.514147292084253e-09,"spike":false}
+ HTTP 200
+{"score":0.01462876822439914,"spike":false}
+ HTTP 200
+{"score":0.10379593260635837,"spike":false}
+ HTTP 200
+--- probe cost: 20 /ready calls
+avg 15.7 ms per /ready call
