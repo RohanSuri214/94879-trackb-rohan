@@ -93,7 +93,7 @@ if __name__ == "__main__":
     print("== 1. Evidently per-feature drift =="); evidently_drift(ref, cur)
     print("\n== 2. Summary statistics =="); summary(ref, cur)
     print("\n== 3. Row-by-row comparison =="); rowwise(ref, cur)
-    print("\n== 4. Effect on model OUTPUT (not accuracy: no current labels) =="); score_impact(ref, cur, a.model)
+    print("\n== 4. Effect on model OUTPUT (output only; accuracy is in section 5) =="); score_impact(ref, cur, a.model)
 
 
 def outcome_check(ref, cur, model_path, horizon=20, percentile=0.90):
