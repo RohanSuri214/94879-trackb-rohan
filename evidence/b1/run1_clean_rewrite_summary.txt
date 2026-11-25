@@ -1,0 +1,1 @@
+[b1] drained 6 s after replay ended; total 45 s; replay_seconds=39 drain_seconds=6

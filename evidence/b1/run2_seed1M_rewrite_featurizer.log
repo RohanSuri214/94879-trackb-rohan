@@ -1,0 +1,31 @@
+/Users/rohan/code/94879-trackb/venv/lib/python3.11/site-packages/authlib/integrations/httpx_client/assertion_client.py:5: AuthlibDeprecationWarning: The httpx module is deprecated; please use httpx2 instead.
+  from ._compat import httpx2
+[featurizer] parquet_mode=rewrite path=data/processed/features.parquet
+[featurizer] listening on ticks.raw -> ticks.features
+[featurizer] consumer error: KafkaError{code=UNKNOWN_TOPIC_OR_PART,val=3,str="Subscribed topic not available: ticks.raw: Broker: Unknown topic or partition"}
+[timing] t=    8.3s raw=601 rows=500 last_flush_ms=187.3 busy_s=3.93 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   11.9s raw=1196 rows=1000 last_flush_ms=185.4 busy_s=7.60 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   15.7s raw=1799 rows=1500 last_flush_ms=182.6 busy_s=11.35 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   19.5s raw=2397 rows=2000 last_flush_ms=186.8 busy_s=15.21 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   23.3s raw=2994 rows=2500 last_flush_ms=183.8 busy_s=19.00 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   27.1s raw=3591 rows=3000 last_flush_ms=179.4 busy_s=22.77 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   31.3s raw=4192 rows=3500 last_flush_ms=273.7 busy_s=26.94 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   35.9s raw=4794 rows=4000 last_flush_ms=231.3 busy_s=31.50 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   39.9s raw=5389 rows=4500 last_flush_ms=200.3 busy_s=35.51 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   44.0s raw=5988 rows=5000 last_flush_ms=200.1 busy_s=39.68 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   48.0s raw=6586 rows=5500 last_flush_ms=189.1 busy_s=43.60 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   51.9s raw=7189 rows=6000 last_flush_ms=197.6 busy_s=47.49 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   55.8s raw=7784 rows=6500 last_flush_ms=188.5 busy_s=51.48 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   59.6s raw=8383 rows=7000 last_flush_ms=191.8 busy_s=55.26 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   63.4s raw=8981 rows=7500 last_flush_ms=188.8 busy_s=59.07 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   67.2s raw=9584 rows=8000 last_flush_ms=189.4 busy_s=62.87 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   71.1s raw=10181 rows=8500 last_flush_ms=220.8 busy_s=66.71 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   74.9s raw=10779 rows=9000 last_flush_ms=183.6 busy_s=70.52 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   78.9s raw=11375 rows=9500 last_flush_ms=183.4 busy_s=74.49 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   82.9s raw=11977 rows=10000 last_flush_ms=196.3 busy_s=78.57 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   86.8s raw=12577 rows=10500 last_flush_ms=196.8 busy_s=82.37 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   90.8s raw=13173 rows=11000 last_flush_ms=185.9 busy_s=86.40 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   94.6s raw=13771 rows=11500 last_flush_ms=189.0 busy_s=90.26 parse=0% features=0% produce=0% parquet=100%
+[timing] t=   98.5s raw=14371 rows=12000 last_flush_ms=192.2 busy_s=94.16 parse=0% features=0% produce=0% parquet=100%
+[timing] t=  102.4s raw=14973 rows=12500 last_flush_ms=203.9 busy_s=98.00 parse=0% features=0% produce=0% parquet=100%
+[timing] t=  106.3s raw=15568 rows=13000 last_flush_ms=204.9 busy_s=101.90 parse=0% features=0% produce=0% parquet=100%
