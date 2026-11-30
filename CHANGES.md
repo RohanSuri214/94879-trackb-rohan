@@ -1,6 +1,6 @@
 # Track B: what changed and how to reproduce (Rohan Suri, Team 9)
 
-The first commit (`55ad498`, tagged `starter-kit`) is the **unmodified** starter kit. Every later commit is a change. To see all of them at once:
+The first commit (tagged `starter-kit`) is the **unmodified** starter kit. Every later commit is a change. To see all of them at once:
 
 ```bash
 git diff starter-kit..main --stat
