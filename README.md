@@ -1,3 +1,5 @@
+> **Rohan Suri (Team 9) Track B work:** see [CHANGES.md](CHANGES.md) for what changed, results, and how to reproduce. Memo draft in [docs/](docs/).
+
 # 94-879 Track B Starter Kit
 
 A trimmed-down, portable pipeline (Kafka -> features -> model -> MLflow ->
